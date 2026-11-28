@@ -124,8 +124,8 @@
             "id": 1257070,
             "language": "D",
             "license": "BSL-1.0",
-            "last_commit": "2026-11-27T05:14:26Z",
-            "open_issues": 3830,
+            "last_commit": "2026-11-28T09:46:50Z",
+            "open_issues": 3833,
             "owner": "dlang",
             "repo": "dmd",
             "stars": 3346,
@@ -358,8 +358,8 @@
             "id": 53954149,
             "language": "Starlark",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-26T19:21:55Z",
-            "open_issues": 15,
+            "last_commit": "2026-11-27T17:18:41Z",
+            "open_issues": 13,
             "owner": "bazel-contrib",
             "repo": "rules_d",
             "stars": 27,
@@ -574,8 +574,8 @@
             "id": 84109846,
             "language": "D",
             "license": "MIT",
-            "last_commit": "2026-11-26T06:48:55Z",
-            "open_issues": 159,
+            "last_commit": "2026-11-28T09:51:17Z",
+            "open_issues": 158,
             "owner": "Pure-D",
             "repo": "serve-d",
             "stars": 276,
@@ -959,11 +959,11 @@
             "id": 2052937,
             "language": "D",
             "license": null,
-            "last_commit": "2026-11-18T16:40:45Z",
+            "last_commit": "2026-11-27T19:53:20Z",
             "open_issues": 53,
             "owner": "adamdruppe",
             "repo": "arsd",
-            "stars": 570,
+            "stars": 569,
             "topics": [
               "d"
             ]
@@ -1227,7 +1227,7 @@
             "id": 839582107,
             "language": "D",
             "license": "MIT",
-            "last_commit": "2026-10-20T22:35:17Z",
+            "last_commit": "2026-11-28T12:03:33Z",
             "open_issues": 0,
             "owner": "Kapendev",
             "repo": "joka",
@@ -1406,11 +1406,11 @@
             "id": 2052937,
             "language": "D",
             "license": null,
-            "last_commit": "2026-11-18T16:40:45Z",
+            "last_commit": "2026-11-27T19:53:20Z",
             "open_issues": 53,
             "owner": "adamdruppe",
             "repo": "arsd",
-            "stars": 570,
+            "stars": 569,
             "topics": [
               "d"
             ]
@@ -1646,11 +1646,11 @@
             "id": 2052937,
             "language": "D",
             "license": null,
-            "last_commit": "2026-11-18T16:40:45Z",
+            "last_commit": "2026-11-27T19:53:20Z",
             "open_issues": 53,
             "owner": "adamdruppe",
             "repo": "arsd",
-            "stars": 570,
+            "stars": 569,
             "topics": [
               "d"
             ]
@@ -1766,11 +1766,11 @@
             "id": 2052937,
             "language": "D",
             "license": null,
-            "last_commit": "2026-11-18T16:40:45Z",
+            "last_commit": "2026-11-27T19:53:20Z",
             "open_issues": 53,
             "owner": "adamdruppe",
             "repo": "arsd",
-            "stars": 570,
+            "stars": 569,
             "topics": [
               "d"
             ]
@@ -1789,7 +1789,7 @@
             "id": 9391449,
             "language": "D",
             "license": null,
-            "last_commit": "2026-11-25T19:48:56Z",
+            "last_commit": "2026-11-28T14:21:02Z",
             "open_issues": 24,
             "owner": "buggins",
             "repo": "hibernated",
@@ -1817,8 +1817,8 @@
             "id": 9391376,
             "language": "D",
             "license": null,
-            "last_commit": "2026-11-27T09:30:42Z",
-            "open_issues": 21,
+            "last_commit": "2026-11-27T19:25:59Z",
+            "open_issues": 20,
             "owner": "buggins",
             "repo": "ddbc",
             "stars": 82,
@@ -1852,7 +1852,7 @@
             "language": "D",
             "license": "BSL-1.0",
             "last_commit": "2026-11-26T05:25:23Z",
-            "open_issues": 48,
+            "open_issues": 49,
             "owner": "mysql-d",
             "repo": "mysql-native",
             "stars": 80,
@@ -1966,11 +1966,11 @@
             "id": 2052937,
             "language": "D",
             "license": null,
-            "last_commit": "2026-11-18T16:40:45Z",
+            "last_commit": "2026-11-27T19:53:20Z",
             "open_issues": 53,
             "owner": "adamdruppe",
             "repo": "arsd",
-            "stars": 570,
+            "stars": 569,
             "topics": [
               "d"
             ]
@@ -2166,11 +2166,11 @@
             "id": 125155159,
             "language": "D",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-24T05:14:39Z",
-            "open_issues": 16,
+            "last_commit": "2026-11-28T01:55:37Z",
+            "open_issues": 17,
             "owner": "abraunegg",
             "repo": "onedrive",
-            "stars": 13044,
+            "stars": 13045,
             "topics": [
               "business",
               "linux",
@@ -2333,8 +2333,8 @@
             "id": 17363774,
             "language": "D",
             "license": "BSL-1.0",
-            "last_commit": "2026-11-27T16:52:00Z",
-            "open_issues": 70,
+            "last_commit": "2026-11-28T15:20:29Z",
+            "open_issues": 66,
             "owner": "buggins",
             "repo": "dlangui",
             "stars": 870,
@@ -2362,11 +2362,11 @@
             "id": 2052937,
             "language": "D",
             "license": null,
-            "last_commit": "2026-11-18T16:40:45Z",
+            "last_commit": "2026-11-27T19:53:20Z",
             "open_issues": 53,
             "owner": "adamdruppe",
             "repo": "arsd",
-            "stars": 570,
+            "stars": 569,
             "topics": [
               "d"
             ]
@@ -2430,7 +2430,7 @@
             "id": 923238342,
             "language": "D",
             "license": "MIT",
-            "last_commit": "2026-11-23T15:02:44Z",
+            "last_commit": "2026-11-28T14:30:00Z",
             "open_issues": 0,
             "owner": "Kymorphia",
             "repo": "gid",
@@ -2554,10 +2554,10 @@
             "language": "D",
             "license": "BSD-2-Clause",
             "last_commit": "2025-06-16T20:39:43Z",
-            "open_issues": 145,
+            "open_issues": 146,
             "owner": "Inochi2D",
             "repo": "inochi-creator",
-            "stars": 1270,
+            "stars": 1271,
             "topics": []
           },
           "first_seen": "2026-08-28T18:57:02.690Z"
@@ -2578,7 +2578,7 @@
             "open_issues": 26,
             "owner": "Inochi2D",
             "repo": "inochi-session",
-            "stars": 413,
+            "stars": 412,
             "topics": [
               "streaming",
               "vtuber",
@@ -2599,7 +2599,7 @@
             "id": 923238342,
             "language": "D",
             "license": "MIT",
-            "last_commit": "2026-11-23T15:02:44Z",
+            "last_commit": "2026-11-28T14:30:00Z",
             "open_issues": 0,
             "owner": "Kymorphia",
             "repo": "gid",
@@ -2620,7 +2620,7 @@
             "id": 923238342,
             "language": "D",
             "license": "MIT",
-            "last_commit": "2026-11-23T15:02:44Z",
+            "last_commit": "2026-11-28T14:30:00Z",
             "open_issues": 0,
             "owner": "Kymorphia",
             "repo": "gid",
@@ -2774,7 +2774,7 @@
                 "open_issues": 2,
                 "owner": "BindBC",
                 "repo": "bindbc-sdl",
-                "stars": 135,
+                "stars": 136,
                 "topics": [
                   "bindbc",
                   "dlang",
@@ -3696,11 +3696,11 @@
             "id": 2052937,
             "language": "D",
             "license": null,
-            "last_commit": "2026-11-18T16:40:45Z",
+            "last_commit": "2026-11-27T19:53:20Z",
             "open_issues": 53,
             "owner": "adamdruppe",
             "repo": "arsd",
-            "stars": 570,
+            "stars": 569,
             "topics": [
               "d"
             ]
@@ -3719,11 +3719,11 @@
             "id": 767346331,
             "language": "D",
             "license": "MIT",
-            "last_commit": "2026-11-22T16:19:33Z",
+            "last_commit": "2026-11-28T12:06:52Z",
             "open_issues": 2,
             "owner": "Kapendev",
             "repo": "parin",
-            "stars": 148,
+            "stars": 149,
             "topics": [
               "cross-platform",
               "dlang",
@@ -3975,11 +3975,11 @@
             "id": 2052937,
             "language": "D",
             "license": null,
-            "last_commit": "2026-11-18T16:40:45Z",
+            "last_commit": "2026-11-27T19:53:20Z",
             "open_issues": 53,
             "owner": "adamdruppe",
             "repo": "arsd",
-            "stars": 570,
+            "stars": 569,
             "topics": [
               "d"
             ]
@@ -3998,11 +3998,11 @@
             "id": 2052937,
             "language": "D",
             "license": null,
-            "last_commit": "2026-11-18T16:40:45Z",
+            "last_commit": "2026-11-27T19:53:20Z",
             "open_issues": 53,
             "owner": "adamdruppe",
             "repo": "arsd",
-            "stars": 570,
+            "stars": 569,
             "topics": [
               "d"
             ]
@@ -4205,7 +4205,7 @@
             "open_issues": 23,
             "owner": "libmir",
             "repo": "dcompute",
-            "stars": 144,
+            "stars": 145,
             "topics": [
               "cuda",
               "d",
@@ -4562,11 +4562,11 @@
             "id": 2052937,
             "language": "D",
             "license": null,
-            "last_commit": "2026-11-18T16:40:45Z",
+            "last_commit": "2026-11-27T19:53:20Z",
             "open_issues": 53,
             "owner": "adamdruppe",
             "repo": "arsd",
-            "stars": 570,
+            "stars": 569,
             "topics": [
               "d"
             ]
@@ -4708,11 +4708,11 @@
             "id": 2052937,
             "language": "D",
             "license": null,
-            "last_commit": "2026-11-18T16:40:45Z",
+            "last_commit": "2026-11-27T19:53:20Z",
             "open_issues": 53,
             "owner": "adamdruppe",
             "repo": "arsd",
-            "stars": 570,
+            "stars": 569,
             "topics": [
               "d"
             ]
@@ -5341,7 +5341,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T16:55:23.980Z",
+    "last_updated": "2026-11-28T15:46:08.960Z",
     "original_repository_info": {
       "archived": false,
       "description": "  A curated list of awesome D documents, frameworks, libraries and software. Inspired by awesome-python.",
